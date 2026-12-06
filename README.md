@@ -1,378 +1,134 @@
 
-<!-- =====================================================
-     LAVANYA | GITHUB PROFILE README
-     Username: lavanya-62
-     Theme: Premium Pink
-===================================================== -->
 
-<!-- ================= PINK BANNER ================= -->
+\<div align="center">
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)"
-      srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:713B60,50:C76A9B,100:EF93C4&text=Lavanya&fontColor=FFFFFF&fontSize=65&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=18"/>
-    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:FCE4EC,50:F8BBD0,100:EF93C4&text=Lavanya&fontColor=8E416C&fontSize=65&fontAlignY=38&desc=Aspiring%20Software%20Developer&descAlignY=60&descSize=18" width="100%" alt="Lavanya pink banner"/>
-  </picture>
-</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=200&section=header&text=Hey%20there,%20I](https://capsule-render.vercel.app/api?type=waving\&color=F4A7C3\&height=200\&section=header\&text=Hey%20there,%20I)'m%20Lavanya!&fontSize=38&fontColor=ffffff&animation=fadeIn&fontAlignY=35" width="100%"/>
 
-<!-- ================= INTRODUCTION ================= -->
+\<h3>💗 Aspiring Software Developer | Python Developer | CSBS Student\</h3>
 
-<h1 align="center">Hey there, I'm Lavanya! 💗</h1>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=E75480&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Learning+Python+and+Java;Building+Projects+and+Growing+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=20\&duration=3000\&pause=1000\&color=E75480\&center=true\&vCenter=true\&width=600\&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Learning+Python+and+Java;Building+Projects+and+Growing+Every+Day)" alt="Typing SVG"/>
 
-<h3 align="center">
-B.Tech CSBS Student | Aspiring Software Developer | Python Developer
-</h3>
+\<p>
+\<img src="[https://komarev.com/ghpvc/?username=lavanya-62&label=Profile%20Views&color=E75480&style=flat](https://komarev.com/ghpvc/?username=lavanya-62\&label=Profile%20Views\&color=E75480\&style=flat)" />
+\<img src="[https://img.shields.io/github/followers/lavanya-62?label=Followers&style=flat&color=E75480](https://img.shields.io/github/followers/lavanya-62?label=Followers\&style=flat\&color=E75480)" />
+\<img src="[https://img.shields.io/github/stars/lavanya-62?label=Stars&style=flat&color=E75480](https://img.shields.io/github/stars/lavanya-62?label=Stars\&style=flat\&color=E75480)" />
+\</p>
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=EF93C4&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Software+Development;Exploring+AI+and+Web+Development;Building+Projects+and+Learning+Every+Day!;Turning+Ideas+into+Code+%E2%9C%A8" alt="Typing animation"/>
-</p>
+\</div>
 
-<!-- ================= PROFILE BADGES ================= -->
+---
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=lavanya-62&style=for-the-badge&color=EF93C4&label=PROFILE+VIEWS" alt="Profile views"/>
-  <img src="https://img.shields.io/github/followers/lavanya-62?style=for-the-badge&color=F8BBD0&labelColor=8E416C&label=FOLLOWERS" alt="GitHub followers"/>
-  <img src="https://img.shields.io/github/stars/lavanya-62?style=for-the-badge&color=FF69B4&labelColor=8E416C&label=STARS" alt="GitHub stars"/>
-</p>
+## 🌸 About Me
 
-<br/>
+\<table>
+\<tr>
+\<td width="65%">
 
-<!-- ================= ABOUT ME ================= -->
+- 🎓 B.Tech Computer Science and Business Systems student
+- 💻 Interested in Software Development
+- 🐍 Strong interest in Python programming
+- ☕ Learning Java and Data Structures
+- 🌐 Exploring Web Development and FastAPI
+- 🚀 Building projects and improving my coding skills
+- 🎯 Aspiring to become a Software Engineer
+- 📚 Always ready to learn something new!
 
-<h2 align="center">🌷 About Me</h2>
+\</td>
+\<td width="35%" align="center">
 
-<table align="center" border="0">
-<tr>
-<td width="65%" valign="middle">
+\<img src="[https://github.com/lavanya-62.png](https://github.com/lavanya-62.png)" width="180" alt="Lavanya's GitHub Avatar"/>
 
-### Hello, I'm Lavanya! 👩‍💻
+\</td>
+\</tr>
+\</table>
 
-- 🎓 B.Tech Computer Science and Business Systems student.
-- 💻 Aspiring Software Developer.
-- 🐍 Interested in Python programming.
-- ☕ Learning Java and problem-solving.
-- 🤖 Exploring Artificial Intelligence.
-- 🌐 Interested in Web Development.
-- 🚀 Building practical software projects.
-- 🎯 Working towards becoming a Software Engineer.
-- 📍 Tamil Nadu, India.
+---
 
-**My Goal**
+## 💻 Technical Skills
 
-To become a skilled software engineer by continuously learning new technologies, solving real-world problems, and building meaningful projects.
+\<div align="center">
 
-</td>
+### Programming Languages
 
-<td width="35%" align="center" valign="middle">
+\<img src="[https://skillicons.dev/icons?i=python,java,js,ts](https://skillicons.dev/icons?i=python,java,js,ts)" />
 
-<img src="https://github.com/lavanya-62.png" width="180" alt="Lavanya GitHub avatar"/>
+### Web Development
 
-<br/><br/>
+\<img src="[https://skillicons.dev/icons?i=html,css,react,fastapi](https://skillicons.dev/icons?i=html,css,react,fastapi)" />
 
-<img src="https://img.shields.io/badge/Always-Learning-FF69B4?style=for-the-badge" alt="Always learning"/>
+### Tools & Technologies
 
-<br/><br/>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
 
-<img src="https://img.shields.io/badge/Keep-Building-EF93C4?style=for-the-badge" alt="Keep building"/>
+### AI & Other Technologies
 
-</td>
-</tr>
-</table>
+\<img src="[https://img.shields.io/badge/ChromaDB-Database-pink?style=for-the-badge](https://img.shields.io/badge/ChromaDB-Database-pink?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Google%20Gemini-AI-FF69B4?style=for-the-badge](https://img.shields.io/badge/Google%20Gemini-AI-FF69B4?style=for-the-badge)" />
 
-<br/>
+\</div>
 
-<!-- ================= TECH STACK ================= -->
+---
 
-<h2 align="center">💻 Tech Stack & Tools</h2>
+## 🚀 My Featured Projects
 
-<p align="center">
-  <b>Programming Languages</b>
-</p>
+\<div align="center">
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,javascript,typescript,html,css&theme=light" alt="Programming languages"/>
-</p>
+| No. | Project Name                                     | Repository                                                                                |
+| :-: | ------------------------------------------------ | ----------------------------------------------------------------------------------------- |
+|  01 | 🤖 AI Compliance Copilot                         | [View Project](https://github.com/lavanya-62/AI-Compliance-Copilot)                       |
+|  02 | 🔍 AI MPLAD Fraud Detection                      | [View Project](https://github.com/lavanya-62/AI-MPLAD-Fraud-Detection)                    |
+|  03 | 🧠 Memory Verse AI                               | [View Project](https://github.com/lavanya-62/Memory-Verse-AI)                             |
+|  04 | 📚 SmartLearn AI                                 | [View Project](https://github.com/lavanya-62/Smartlearn-AI)                               |
+|  05 | 🎓 Smart Curriculum Activity & Attendance System | [View Project](https://github.com/lavanya-62/Smart-Curriculum-Activity-Attendance-System) |
+|  06 | ⛓️ Trade Finance Blockchain                      | [View Project](https://github.com/lavanya-62/Trade-finance-blockchain)                    |
 
-<p align="center">
-  <b>Frameworks & Technologies</b>
-</p>
+\</div>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,fastapi,git,github,vscode&theme=light" alt="Frameworks and tools"/>
-</p>
+---
 
-<p align="center">
-  <img src="https://img.shields.io/badge/ChromaDB-Vector%20Database-FF69B4?style=flat-square"/>
-  <img src="https://img.shields.io/badge/Google-Gemini-8E416C?style=flat-square"/>
-</p>
+## 📊 GitHub Profile
 
-<br/>
+\<div align="center">
 
-<!-- ================= FEATURED PROJECTS ================= -->
+\<img src="[https://img.shields.io/badge/GitHub-Active%20Learner-E75480?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Active%20Learner-E75480?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/Focus-Software%20Development-F4A7C3?style=for-the-badge](https://img.shields.io/badge/Focus-Software%20Development-F4A7C3?style=for-the-badge)"/>
+\<img src="[https://img.shields.io/badge/Currently-Learning%20Java-FF69B4?style=for-the-badge](https://img.shields.io/badge/Currently-Learning%20Java-FF69B4?style=for-the-badge)"/>
 
-<h2 align="center">🚀 My Featured Projects</h2>
+\</div>
 
-<p align="center">
-  Exploring Artificial Intelligence, Software Development,
-  Web Technologies and Blockchain.
-</p>
+---
 
-<table align="center" border="0">
+## 🐍 My GitHub Contributions
 
-<tr>
-<td width="50%" valign="top">
+\<div align="center">
 
-<h3 align="center">🤖 AI Compliance Copilot</h3>
+\<picture>
+&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/lavanya-62/lavanya-62/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/lavanya-62/lavanya-62/output/github-contribution-grid-snake-dark.svg)">
+&#x20; \<img src="[https://raw.githubusercontent.com/lavanya-62/lavanya-62/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/lavanya-62/lavanya-62/output/github-contribution-grid-snake.svg)" alt="GitHub Contribution Snake" width="100%">
+\</picture>
 
-<p align="center">
-An AI-focused project for compliance assistance.
-</p>
+\</div>
 
-<p align="center">
-<a href="https://github.com/lavanya-62/AI-Compliance-Copilot">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="AI Compliance Copilot"/>
-</a>
-</p>
+---
 
-</td>
+## 🤝 Connect With Me
 
-<td width="50%" valign="top">
+\<div align="center">
 
-<h3 align="center">🛡️ AI MPLAD Fraud Detection</h3>
+\<a href="[https://github.com/lavanya-62](https://github.com/lavanya-62)"> \<img src="[https://img.shields.io/badge/GitHub-Lavanya--62-E75480?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Lavanya--62-E75480?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
 
-<p align="center">
-An AI-based project focused on fraud detection.
-</p>
+\<a href="[https://www.linkedin.com/in/lavanya-s-30ab32383/](https://www.linkedin.com/in/lavanya-s-30ab32383/)"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-F4A7C3?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-F4A7C3?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
 
-<p align="center">
-<a href="https://github.com/lavanya-62/AI-MPLAD-Fraud-Detection">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="AI MPLAD Fraud Detection"/>
-</a>
-</p>
+\</div>
 
-</td>
-</tr>
+---
 
-<tr>
-<td width="50%" valign="top">
+\<div align="center">
 
-<h3 align="center">🧠 Memory Verse AI</h3>
+### 💗 Thanks for visiting my profile!
 
-<p align="center">
-AI-powered knowledge management system with semantic search and Retrieval-Augmented Generation (RAG), built using React, FastAPI, ChromaDB and Google Gemini.
-</p>
+*Keep Learning • Keep Building • Keep Growing*
 
-<p align="center">
-<a href="https://github.com/lavanya-62/Memory-Verse-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Memory Verse AI"/>
-</a>
-</p>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=F4A7C3&height=120&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=F4A7C3\&height=120\&section=footer)" width="100%"/>
 
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">📚 SmartLearn AI</h3>
-
-<p align="center">
-An AI-focused educational project developed for Smart India Hackathon (SIH).
-</p>
-
-<p align="center">
-<a href="https://github.com/lavanya-62/Smartlearn-AI">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="SmartLearn AI"/>
-</a>
-</p>
-
-</td>
-</tr>
-
-<tr>
-<td width="50%" valign="top">
-
-<h3 align="center">📅 Smart Curriculum Activity & Attendance System</h3>
-
-<p align="center">
-A system focused on managing curriculum activities and student attendance.
-</p>
-
-<p align="center">
-<a href="https://github.com/lavanya-62/Smart-Curriculum-Activity-Attendance-System">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Smart Curriculum Activity Attendance System"/>
-</a>
-</p>
-
-</td>
-
-<td width="50%" valign="top">
-
-<h3 align="center">⛓️ Trade Finance Blockchain</h3>
-
-<p align="center">
-A project demonstrating trade finance using blockchain technology.
-</p>
-
-<p align="center">
-<a href="https://github.com/lavanya-62/Trade-finance-blockchain">
-<img src="https://img.shields.io/badge/VIEW%20PROJECT-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="Trade Finance Blockchain"/>
-</a>
-</p>
-
-</td>
-</tr>
-
-</table>
-
-<p align="center">
-  <a href="https://github.com/lavanya-62?tab=repositories">
-    <img src="https://img.shields.io/badge/EXPLORE%20ALL%20REPOSITORIES-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/>
-  </a>
-</p>
-
-<br/>
-
-<!-- ================= GITHUB STATISTICS ================= -->
-
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=lavanya-62&show_icons=true&hide_border=true&bg_color=FFF0F6&title_color=E879B5&icon_color=FF69B4&text_color=8E416C&ring_color=EF93C4" alt="GitHub statistics"/>
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lavanya-62&layout=compact&hide_border=true&bg_color=FFF0F6&title_color=E879B5&text_color=8E416C" alt="Most used languages"/>
-</p>
-
-<br/>
-
-<!-- ================= STREAK ================= -->
-
-<h2 align="center">🔥 GitHub Contribution Streak</h2>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=lavanya-62&hide_border=true&background=FFF0F6&ring=EF93C4&fire=FF69B4&currStreakLabel=E879B5&sideLabels=8E416C&currStreakNum=FF69B4&sideNums=E879B5&dates=8E416C" alt="GitHub streak"/>
-</p>
-
-<br/>
-
-<!-- ================= ACTIVITY GRAPH ================= -->
-
-<h2 align="center">🌸 Contribution Activity</h2>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=lavanya-62&bg_color=FFF0F6&color=8E416C&line=EF93C4&point=FF69B4&area=true&hide_border=true" width="100%" alt="GitHub activity graph"/>
-</p>
-
-<br/>
-
-<!-- ================= CONTRIBUTION SNAKE ================= -->
-
-<h2 align="center">🐍 My Contribution Snake</h2>
-
-<p align="center">
-  <i>Watch my GitHub contributions come to life!</i>
-</p>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/lavanya-62/lavanya-62/output/github-contribution-grid-snake-dark.svg"/>
-    <img src="https://raw.githubusercontent.com/lavanya-62/lavanya-62/output/github-contribution-grid-snake.svg" width="100%" alt="GitHub contribution snake"/>
-  </picture>
-</p>
-
-<!--
-SNAKE ANIMATION SETUP
-
-Create this file:
-.github/workflows/snake.yml
-
-Paste the following GitHub Action:
-
-name: Generate Contribution Snake
-
-on:
-  schedule:
-    - cron: "0 0 * * *"
-  workflow_dispatch:
-
-permissions:
-  contents: write
-
-jobs:
-  generate:
-    runs-on: ubuntu-latest
-
-    steps:
-      - name: Generate Snake
-        uses: Platane/snk@v3
-        with:
-          github_user_name: lavanya-62
-          outputs: |
-            dist/github-contribution-grid-snake.svg
-            dist/github-contribution-grid-snake-dark.svg?palette=github-dark
-
-      - name: Publish Snake
-        uses: crazy-max/ghaction-github-pages@v4
-        with:
-          target_branch: output
-          build_dir: dist
-        env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-
-Run the workflow manually once.
--->
-
-<br/>
-
-<!-- ================= CONNECT ================= -->
-
-<h2 align="center">💌 Let's Connect!</h2>
-
-<p align="center">
-I'm always excited to connect with developers,
-learn new technologies and explore opportunities.
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/lavanya-s-30ab32383/">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-
-  <a href="mailto:lavanyas2266@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-
-  <a href="https://github.com/lavanya-62">
-    <img src="https://img.shields.io/badge/GitHub-Follow-8E416C?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-</p>
-
-<br/>
-
-<!-- ================= DEVELOPER MOTTO ================= -->
-
-<h2 align="center">🌷 My Developer Motto</h2>
-
-<p align="center">
-  <i>"Dream. Learn. Code. Build. Repeat."</i>
-</p>
-
-<p align="center">
-  💗 Keep Learning • Keep Building • Keep Growing 💗
-</p>
-
-<br/>
-
-<!-- ================= FOOTER ================= -->
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:EF93C4,50:F8BBD0,100:FCE4EC&height=130&section=footer" width="100%" alt="Pink waving footer"/>
-</p>
-
-<h3 align="center">Thanks for visiting my GitHub Profile! 💕</h3>
-
-<p align="center">
-  <b>Made with 💗 by Lavanya</b>
-</p>
-
-<!-- ================= END ================= -->
-
-
-
+\</div>
