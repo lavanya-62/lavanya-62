@@ -67,21 +67,86 @@
 
 ---
 
-## 🚀 My Featured Projects
-
 <div align="center">
 
-| No. | Project Name | Repository |
-|:---:|---|---|
-| 01 | 🤖 AI Compliance Copilot | [View Project](https://github.com/lavanya-62/AI-Compliance-Copilot) |
-| 02 | 🔍 AI MPLAD Fraud Detection | [View Project](https://github.com/lavanya-62/AI-MPLAD-Fraud-Detection) |
-| 03 | 🧠 Memory Verse AI | [View Project](https://github.com/lavanya-62/Memory-Verse-AI) |
-| 04 | 📚 SmartLearn AI | [View Project](https://github.com/lavanya-62/Smartlearn-AI) |
-| 05 | 🎓 Smart Curriculum Activity & Attendance System | [View Project](https://github.com/lavanya-62/Smart-Curriculum-Activity-Attendance-System) |
-| 06 | ⛓️ Trade Finance Blockchain | [View Project](https://github.com/lavanya-62/Trade-finance-blockchain) |
+<table>
+<tr>
+<td width="50%" align="center">
+
+### 🤖 AI Compliance Copilot
+
+AI-powered compliance project.
+
+<a href="https://github.com/lavanya-62/AI-Compliance-Copilot">
+<img src="https://img.shields.io/badge/View%20Project-E75480?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 🔍 AI MPLAD Fraud Detection
+
+AI-based fraud detection project.
+
+<a href="https://github.com/lavanya-62/AI-MPLAD-Fraud-Detection">
+<img src="https://img.shields.io/badge/View%20Project-E75480?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🧠 Memory Verse AI
+
+AI-powered memory and learning project.
+
+<a href="https://github.com/lavanya-62/Memory-Verse-AI">
+<img src="https://img.shields.io/badge/View%20Project-E75480?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### 📚 SmartLearn AI
+
+Smart learning project using AI.
+
+<a href="https://github.com/lavanya-62/Smartlearn-AI">
+<img src="https://img.shields.io/badge/View%20Project-E75480?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" align="center">
+
+### 🎓 Smart Curriculum Activity & Attendance System
+
+Curriculum activity and attendance management project.
+
+<a href="https://github.com/lavanya-62/Smart-Curriculum-Activity-Attendance-System">
+<img src="https://img.shields.io/badge/View%20Project-E75480?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### ⛓️ Trade Finance Blockchain
+
+Blockchain-based trade finance project.
+
+<a href="https://github.com/lavanya-62/Trade-finance-blockchain">
+<img src="https://img.shields.io/badge/View%20Project-E75480?style=for-the-badge&logo=github&logoColor=white">
+</a>
+
+</td>
+</tr>
+</table>
 
 </div>
-
 ---
 
 ## 📊 GitHub Profile
